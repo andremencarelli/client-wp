@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.andremencarelli.client-wp</id>
+  <name>WhatsApp Linux</name>
+  <summary>Cliente desktop do WhatsApp para Linux</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <description>
+    <p>
+      Cliente desktop leve para WhatsApp Web no Linux desenvolvido com Tauri v2,
+      com suporte a System Tray (StatusNotifierItem), notificações nativas via D-Bus
+      e integração com Wayland e X11.
+    </p>
+  </description>
+  <launchable type="desktop-id">io.github.andremencarelli.client-wp.desktop</launchable>
+  <url type="homepage">https://github.com/andremencarelli/client-wp</url>
+  <content_rating type="oars-1.1" />
+</component>

@@ -1,0 +1,18 @@
+# Rust / Tauri
+target/
+src-tauri/target/
+src-tauri/gen/
+
+# Packaging & build artifacts
+dist/
+*.AppImage
+*.flatpak
+.flatpak-builder/
+build-dir/
+repo/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/

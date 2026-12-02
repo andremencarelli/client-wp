@@ -1,0 +1,19 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Default capabilities for client-wp",
+  "windows": ["main"],
+  "remote": {
+    "urls": ["https://web.whatsapp.com/*", "https://*.whatsapp.com/*", "https://*.whatsapp.net/*"]
+  },
+  "permissions": [
+    "core:default",
+    "core:window:allow-show",
+    "core:window:allow-hide",
+    "core:window:allow-set-focus",
+    "core:window:allow-unminimize",
+    "notification:default",
+    "window-state:default",
+    "autostart:default"
+  ]
+}

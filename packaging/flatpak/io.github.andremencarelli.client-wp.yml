@@ -1,0 +1,35 @@
+app-id: io.github.andremencarelli.client-wp
+runtime: org.gnome.Platform
+runtime-version: "47"
+sdk: org.gnome.Sdk
+sdk-extensions:
+  - org.freedesktop.Sdk.Extension.rust-stable
+command: client-wp
+
+finish-args:
+  - --share=ipc
+  - --share=network
+  - --socket=wayland
+  - --socket=fallback-x11
+  - --socket=pulseaudio
+  - --device=dri
+  - --talk-name=org.freedesktop.Notifications
+  - --talk-name=org.kde.StatusNotifierWatcher
+  - --talk-name=org.freedesktop.portal.Desktop
+
+modules:
+  - name: client-wp
+    buildsystem: simple
+    build-options:
+      append-path: /usr/lib/sdk/rust-stable/bin
+      env:
+        CARGO_HOME: /run/build/client-wp/cargo
+    build-commands:
+      - cargo build --release --manifest-path src-tauri/Cargo.toml
+      - install -Dm755 src-tauri/target/release/client-wp /app/bin/client-wp
+      - install -Dm644 assets/io.github.andremencarelli.client-wp.desktop /app/share/applications/io.github.andremencarelli.client-wp.desktop
+      - install -Dm644 assets/io.github.andremencarelli.client-wp.metainfo.xml /app/share/metainfo/io.github.andremencarelli.client-wp.metainfo.xml
+      - install -Dm644 src-tauri/icons/icon.png /app/share/icons/hicolor/512x512/apps/io.github.andremencarelli.client-wp.png
+    sources:
+      - type: dir
+        path: ../..

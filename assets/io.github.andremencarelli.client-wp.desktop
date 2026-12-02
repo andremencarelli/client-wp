@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=WhatsApp Linux
+Comment=Cliente desktop não-oficial do WhatsApp para Linux
+Exec=client-wp
+Icon=io.github.andremencarelli.client-wp
+Terminal=false
+Type=Application
+Categories=Network;InstantMessaging;Chat;
+StartupWMClass=client-wp
+Keywords=whatsapp;chat;messaging;
